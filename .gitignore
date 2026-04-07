@@ -1,0 +1,29 @@
+# Java / Spring Boot
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.vscode/
+backend/.DS_Store
+
+# Flutter / Dart
+frontend/mobile_app/.dart_tool/
+frontend/mobile_app/.idea/
+frontend/mobile_app/build/
+frontend/mobile_app/.flutter-plugins
+frontend/mobile_app/.flutter-plugins-dependencies
+frontend/mobile_app/*.iml
+frontend/mobile_app/.metadata
+frontend/mobile_app/.vscode/
+frontend/mobile_app/ios/
+frontend/mobile_app/android/
+
+# Logs
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
